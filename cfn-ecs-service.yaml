@@ -25,7 +25,7 @@ Parameters:
 Mappings:
   BackendServiceMap:
     Production:
-      "DesiredCount": 1
+      "DesiredCount": 2
       "ContainerName": "ecsdemo-backend-service"
       "ContainerPort": 8080      
     Staging:
@@ -38,7 +38,7 @@ Mappings:
       "ContainerPort": 8080
   FrontendWebAppMap:
     Production:
-      "DesiredCount": 1
+      "DesiredCount": 2
       "ContainerName" : "ecsdemo-frontend-app"
       "ContainerPort" : 8080
     Staging:
